@@ -205,8 +205,8 @@ python UNITY/interface.py
 
 | Nom | GitHub |
 |-----|--------|
-| Salma Benamar | [@saliza21](https://github.com/saliza21) |
 | Khalil Ghanam | [@khalil-ghanam](https://github.com/khalil-ghanam/khalil-ghanam)|
+| Salma Benamar | [@saliza21](https://github.com/saliza21) |
 | Danylo Sukach | |
 | Khanie Tsitana | |
 
