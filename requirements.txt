@@ -1,0 +1,10 @@
+numpy
+scipy
+pandas
+open3d
+scikit-image
+opencv-python
+mediapipe
+networkx
+plyfile
+PyQt6
