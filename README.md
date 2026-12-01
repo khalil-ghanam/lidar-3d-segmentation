@@ -2,7 +2,7 @@
 
 > Projet Annuel – Master 1 Informatique, parcours Intelligence Artificielle en Facteurs Humains & Santé  
 > Université de Caen Normandie — Mai 2026  
-> Encadré par : M. Youssef Chahir · M. Nolan Merry
+> Encadré par : M. Youssef Chahir 
 
 **Équipe :** Khalil Ghanam · Danylo Sukach · Khanie Tsitana · Salma Benamar
 
